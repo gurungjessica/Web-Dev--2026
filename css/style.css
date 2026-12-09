@@ -1,0 +1,36 @@
+:root {
+    --color-beige: #FBEBDA;
+    --color-pinku: #F8BED7;
+    --color-thanos: #C092AD;
+}
+
+body {
+    font-family: monospace;
+    background-color: var(--color-beige);
+}
+
+p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: blue;
+}
+
+h1{
+    color: var(--color-thanos);
+}
+
+ul,ol {
+    padding-left: 280;
+}
+ol{
+list-style-type:upper-latin;
+
+}
+
+ol lit::first-letter {
+
+    text-transform:uppercase;
+    font: size 1.5em;
+
+    font-weight: bold;
+    color: var(--color-thanos)
+}
